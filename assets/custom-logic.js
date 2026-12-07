@@ -113,19 +113,19 @@ const applyDOMChanges = () => {
     iaSpan.dataset.localAdded = "true";
   }
 
-  // 1.11. Sello de Postulación CORFO (Hero Section)
+  // 1.11. Sello Oficial Ganador CORFO + Apoyo Chrysalis (Hero Section - Cláusula 12° Convenio)
   if (!document.getElementById('corfo-badge')) {
     const h1 = document.querySelector('h1');
     if (h1 && h1.parentNode) {
       const badge = document.createElement('div');
       badge.id = 'corfo-badge';
       badge.style.textAlign = 'center';
-      badge.innerHTML = '<span style="display:inline-block; background:rgba(255,59,48,0.1); color:#ff3b30; border: 1px solid #ff3b30; padding: 6px 12px; border-radius: 20px; font-size: 13px; font-weight: 700; margin-bottom: 15px;">🚀 Proyecto Postulado Semilla Inicia Mujer 2026</span>';
+      badge.innerHTML = '<span style="display:inline-flex; align-items:center; gap:8px; flex-wrap:wrap; justify-content:center; background:linear-gradient(135deg, rgba(16,185,129,0.14), rgba(59,130,246,0.16)); color:#34d399; border: 1px solid rgba(52,211,153,0.45); padding: 7px 16px; border-radius: 9999px; font-size: 13px; font-weight: 700; margin-bottom: 16px; box-shadow: 0 4px 14px rgba(16,185,129,0.12);">🏆 Proyecto Ganador CORFO Semilla Inicia Mujer 2026 <span style="opacity:0.6;">•</span> <span style="color:#93c5fd;">Apoyado por CHRYSALIS</span></span>';
       h1.parentNode.insertBefore(badge, h1);
     }
   }
 
-  // 1.12. Texto de Footer Personalizado y Transparencia Legal
+  // 1.12. Texto de Footer Personalizado, Transparencia Legal y Reconocimiento CORFO/CHRYSALIS
   if (!document.getElementById('custom-melissa-footer')) {
     const allTextElements = Array.from(document.querySelectorAll('*'));
     for (const el of allTextElements) {
@@ -136,6 +136,11 @@ const applyDOMChanges = () => {
         const newFooter = document.createElement('div');
         newFooter.id = 'custom-melissa-footer';
         newFooter.innerHTML = `
+          <div style="display:inline-flex; align-items:center; gap:10px; flex-wrap:wrap; justify-content:center; background:rgba(30,41,59,0.55); border:1px solid rgba(148,163,184,0.2); padding:8px 18px; border-radius:9999px; margin-bottom:14px; font-size:12.5px; color:#cbd5e1;">
+            <span>🏛️ <strong style="color:#f8fafc;">CORFO</strong> Semilla Inicia Mujer 2026</span>
+            <span style="color:#475569;">|</span>
+            <span>🚀 Una empresa apoyada por <strong style="color:#60a5fa;">CHRYSALIS</strong> (PUCV)</span>
+          </div><br>
           © 2026 IA Local Chile • Santiago, Chile<br>
           <div style="margin: 10px 0; font-size: 13px;">
             <a href="/privacidad" style="color: #60a5fa; text-decoration: underline; margin-right: 12px; font-weight: 500;">Política de Privacidad</a>
@@ -635,8 +640,8 @@ ARQUITECTURA IA HÍBRIDA LOCAL-FIRST:
 
 NUESTROS 4 PLANES OFICIALES (Valores con 50% de descuento de lanzamiento YA APLICADO):
 1. Plan Presencia Digital: $74.500 CLP/mes (Precio de lista normal $149.000). Incluye sitio web profesional, hosting, dominio y bot básico de FAQs.
-2. Plan Piloto Automático: $144.500 CLP/mes (Precio de lista normal $289.000). El más popular. Incluye Empleado Digital 24/7 conectado a WhatsApp, agenda citas en Google Meet automáticamente y Community Manager IA para redes sociales.
-3. Plan Dominio Total: $224.500 CLP/mes (Precio de lista normal $449.000). Incluye todo lo anterior más contenido diario (L-D), respuestas automáticas en redes, blog SEO y soporte prioritario VIP.
+2. Plan Piloto Automático: $144.500 CLP/mes (Precio de lista normal $289.000). El más popular. Incluye Empleado Digital 24/7 conectado a WhatsApp, agendamiento automático en Google Meet, memoria de contexto y reporte mensual automático de ROI.
+3. Plan Dominio Total: $224.500 CLP/mes (Precio de lista normal $449.000). Incluye todo lo anterior más atención multicanal (WhatsApp + Instagram + Web), base documental privada sobre tus PDFs (RAG local), reactivación automatizada de leads y soporte prioritario VIP.
 4. Plan Enterprise: A convenir / personalizado para corporaciones con sistemas ERP/CRM propios y servidor dedicado local.
 
 DIRECTRICES CRÍTICAS PARA PRECIOS:
@@ -758,8 +763,56 @@ REGLAS OBLIGATORIAS DE AGENDAMIENTO:
   }
 };
 
-// --- Inyección UI para CORFO (Semilla Inicia Mujer) ---
+// --- Inyección UI para 3 Industrias con ROI Claro + CORFO/Chrysalis ---
+function injectIndustryRoiSection() {
+  if (document.getElementById('industry-roi-section')) return true;
+  const pricingHeader = Array.from(document.querySelectorAll('h2')).find(h => h.textContent.includes('Niveles de Automatización'));
+  const targetSection = pricingHeader ? pricingHeader.closest('section') : null;
+  if (!targetSection || !targetSection.parentNode) return false;
+
+  const roiSection = document.createElement('section');
+  roiSection.id = 'industry-roi-section';
+  roiSection.style.maxWidth = '1120px';
+  roiSection.style.margin = '3.5rem auto';
+  roiSection.style.padding = '0 1.25rem';
+  roiSection.innerHTML = `
+    <div style="text-align:center; margin-bottom:2rem;">
+      <h2 style="font-size:2rem; font-weight:800; color:#f8fafc; margin-bottom:0.6rem;">Retorno de Inversión por Industria (ROI)</h2>
+      <p style="color:#94a3b8; font-size:1.05rem; max-width:680px; margin:0 auto;">Soluciones diseñadas para pagarse solas desde el primer mes recuperando clientes y horas de tu equipo.</p>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:1.25rem;">
+      <div style="background:rgba(15,23,42,0.72); border:1px solid rgba(59,130,246,0.28); border-radius:16px; padding:1.5rem; backdrop-filter:blur(10px);">
+        <div style="font-size:1.6rem; margin-bottom:0.6rem;">🏥</div>
+        <h3 style="font-size:1.2rem; font-weight:700; color:#f8fafc; margin-bottom:0.5rem;">Clínicas Médicas y Dentales</h3>
+        <p style="color:#cbd5e1; font-size:0.95rem; line-height:1.55; margin-bottom:0.9rem;">Atención 24/7 en WhatsApp, agendamiento automático con especialistas y recordatorios para reducir inasistencias bajo privacidad local.</p>
+        <div style="background:rgba(16,185,129,0.12); border:1px solid rgba(16,185,129,0.3); color:#34d399; padding:8px 12px; border-radius:8px; font-size:0.88rem; font-weight:600;">
+          💰 ROI: Recuperar 2 a 3 pacientes al mes cubre el 100% del plan.
+        </div>
+      </div>
+      <div style="background:rgba(15,23,42,0.72); border:1px solid rgba(139,92,246,0.28); border-radius:16px; padding:1.5rem; backdrop-filter:blur(10px);">
+        <div style="font-size:1.6rem; margin-bottom:0.6rem;">🏠</div>
+        <h3 style="font-size:1.2rem; font-weight:700; color:#f8fafc; margin-bottom:0.5rem;">Inmobiliarias y Corredoras</h3>
+        <p style="color:#cbd5e1; font-size:0.95rem; line-height:1.55; margin-bottom:0.9rem;">Respuesta instantánea en menos de 3 segundos, filtro de renta/comuna y agenda directa de visitas fuera de horario en Google Calendar.</p>
+        <div style="background:rgba(16,185,129,0.12); border:1px solid rgba(16,185,129,0.3); color:#34d399; padding:8px 12px; border-radius:8px; font-size:0.88rem; font-weight:600;">
+          💰 ROI: 1 sola comisión de arriendo o venta paga meses de servicio.
+        </div>
+      </div>
+      <div style="background:rgba(15,23,42,0.72); border:1px solid rgba(236,72,153,0.28); border-radius:16px; padding:1.5rem; backdrop-filter:blur(10px);">
+        <div style="font-size:1.6rem; margin-bottom:0.6rem;">⚖️</div>
+        <h3 style="font-size:1.2rem; font-weight:700; color:#f8fafc; margin-bottom:0.5rem;">Estudios Jurídicos y Contables</h3>
+        <p style="color:#cbd5e1; font-size:0.95rem; line-height:1.55; margin-bottom:0.9rem;">Filtro inicial de causas y consultas sobre documentos internos con secreto profesional estricto en servidor local chileno.</p>
+        <div style="background:rgba(16,185,129,0.12); border:1px solid rgba(16,185,129,0.3); color:#34d399; padding:8px 12px; border-radius:8px; font-size:0.88rem; font-weight:600;">
+          💰 ROI: Ahorra +10 horas semanales de atención improductiva de socios.
+        </div>
+      </div>
+    </div>
+  `;
+  targetSection.parentNode.insertBefore(roiSection, targetSection);
+  return true;
+}
+
 function injectCorfoSection() {
+  injectIndustryRoiSection();
   // Evitar duplicados
   if(document.getElementById('corfo-mission')) return true;
 

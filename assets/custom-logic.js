@@ -402,7 +402,7 @@ const applyDOMChanges = () => {
   }
 
   // 2. Modificación del Botón Nativo de WhatsApp (Instantáneo)
-  const waNative = Array.from(document.querySelectorAll('a[href*="wa.me"]')).find(el => el.id !== 'wa-link-btn');
+  const waNative = Array.from(document.querySelectorAll('a[href*="wa.me"]')).find(el => el.id !== 'wa-link-btn' && !el.classList.contains('hero-cta-secondary') && !el.closest('#wa-messages'));
   if (waNative) {
     if (!waNative.dataset.iconChanged) {
       waNative.href = "https://wa.me/56922138001?text=Hola,%20quiero%20conocer%20m%C3%A1s%20sobre%20IA%20Local%20Chile";

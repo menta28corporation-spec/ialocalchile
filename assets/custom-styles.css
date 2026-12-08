@@ -109,7 +109,7 @@
    DISPOSICIÓN VERTICAL DE BOTONES FLOTANTES (SIN COMPETENCIA)
    ------------------------------------------------------------- */
 /* Botón de WhatsApp oficial en la esquina inferior */
-a[href*="wa.me"]:not(#wa-link-btn), 
+a[href*="wa.me"]:not(#wa-link-btn):not(.hero-cta-secondary):not(#wa-messages a), 
 .whatsapp-float {
   position: fixed !important;
   bottom: 25px !important;
@@ -397,6 +397,28 @@ html {
     text-align: center;
   }
 
+  html, body {
+    overflow-x: hidden !important;
+    max-width: 100% !important;
+  }
+
+  .comparison-section,
+  .pricing-section,
+  .faq-section {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+
+  .comparison-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.25rem !important;
+  }
+
+  .comparison-card {
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+
   /* Ocultar badge flotante de privacidad en móvil para no tapar contenido */
   #privacy-badge {
     display: none !important;
@@ -413,7 +435,7 @@ html {
   }
 
   /* Botones flotantes compactos en móvil */
-  a[href*="wa.me"]:not(#wa-link-btn), 
+  a[href*="wa.me"]:not(#wa-link-btn):not(.hero-cta-secondary):not(#wa-messages a), 
   .whatsapp-float {
     width: 50px !important;
     height: 50px !important;

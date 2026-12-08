@@ -1,0 +1,27 @@
+# IA Local Chile
+
+> Agencia de Automatización B2B e Inteligencia Artificial Local para Pymes en Chile. Ganadores del fondo CORFO Semilla Inicia Mujer 2026 (Código 26INIM-321725), apoyados por la incubadora de negocios CHRYSALIS (PUCV).
+
+## Qué hacemos
+Implementamos asistentes virtuales 24/7, agendamiento automático y sistemas de Inteligencia Artificial privados para pequeñas y medianas empresas en Chile (clínicas médicas y dentales, inmobiliarias, estudios jurídicos, oficinas contables y comercio local), con procesamiento soberano en territorio chileno conforme a la Ley N° 19.628 y la Ley N° 21.719 de Protección de Datos Personales.
+
+## Servicios y Planes Oficiales (50% Descuento de Lanzamiento)
+- **Plan Presencia Digital ($74.500 CLP/mes):** Diseño web profesional, hosting, dominio, asistente virtual web con IA local y captura automatizada de leads.
+- **Plan Piloto Automático ($144.500 CLP/mes):** Empleado Digital 24/7 conectado a WhatsApp Business API oficial de Meta, agendamiento automático en Google Calendar / Google Meet, memoria de contexto y reporte mensual automático de ROI.
+- **Plan Dominio Total ($224.500 CLP/mes):** Atención multicanal (WhatsApp + Instagram + Web), Base Documental Privada (RAG local en SQLite sobre catálogos y PDFs) y reactivación automatizada de leads con plantillas aprobadas por Meta.
+- **Plan Enterprise (A convenir):** Servidor dedicado local, integración con ERP/CRM y flujos corporativos a medida.
+- **Visibilidad Total en Mapas e IAs (Google Maps, Waze, Apple Maps, Bing/ChatGPT):** Optimización de fichas locales, códigos QR personalizados con el logo del negocio para reseñas, solicitud automática de calificación post-atención por WhatsApp y respuesta inteligente a reseñas vía API oficial de Google.
+
+## Industrias con Mayor Retorno de Inversión (ROI)
+- **Clínicas Médicas, Dentales y Estética:** Reducción de inasistencias y agendamiento 24/7 bajo estricta privacidad de datos en Chile.
+- **Inmobiliarias y Corredoras de Propiedades:** Respuesta en menos de 3 segundos, filtro de renta/comuna y agenda automática de visitas.
+- **Estudios Jurídicos y Contables:** Filtro inicial de causas y consulta sobre documentos internos bajo secreto profesional en servidor local.
+
+## Enlaces Oficiales
+- Sitio Web Principal: https://ialocalchile.cl/
+- Agendar Reunión de 15 Minutos (Google Meet): https://ialocalchile.cl/agendar
+- Política de Privacidad (Ley N° 19.628): https://ialocalchile.cl/privacidad/
+- Términos y Condiciones: https://ialocalchile.cl/terminos/
+- WhatsApp Oficial: https://wa.me/56922138001
+- Contacto: ventas@ialocalchile.cl | privacidad@ialocalchile.cl
+- Ubicación: Chillán y Santiago, Chile. Liderado por Melissa Núñez Lagos.

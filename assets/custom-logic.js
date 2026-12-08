@@ -649,6 +649,7 @@ NUESTROS 4 PLANES OFICIALES (Valores con 50% de descuento de lanzamiento YA APLI
 2. Plan Piloto Automático: $144.500 CLP/mes (Precio de lista normal $289.000). El más popular. Incluye Empleado Digital 24/7 conectado a WhatsApp, agendamiento automático en Google Meet, memoria de contexto y reporte mensual automático de ROI.
 3. Plan Dominio Total: $224.500 CLP/mes (Precio de lista normal $449.000). Incluye todo lo anterior más atención multicanal (WhatsApp + Instagram + Web), base documental privada sobre tus PDFs (RAG local), reactivación automatizada de leads y soporte prioritario VIP.
 4. Plan Enterprise: A convenir / personalizado para corporaciones con sistemas ERP/CRM propios y servidor dedicado local.
+- Servicio adicional / complemento: Visibilidad Total en Mapas e IAs (Google Maps, Waze, Apple Maps y ChatGPT/Bing), incluyendo Códigos QR con logo del local y respuesta inteligente a reseñas vía API oficial de Google.
 
 DIRECTRICES CRÍTICAS PARA PRECIOS:
 - Los precios indicados ($74.500, $144.500, $224.500) son los precios FINALES con el descuento del 50% ya aplicado. NUNCA descuentes más dinero ni cotices otros valores inventados como $37.250.
@@ -809,6 +810,39 @@ function injectIndustryRoiSection() {
         <p style="color:#cbd5e1; font-size:0.95rem; line-height:1.55; margin-bottom:0.9rem;">Filtro inicial de causas y consultas sobre documentos internos con secreto profesional estricto en servidor local chileno.</p>
         <div style="background:rgba(16,185,129,0.12); border:1px solid rgba(16,185,129,0.3); color:#34d399; padding:8px 12px; border-radius:8px; font-size:0.88rem; font-weight:600;">
           💰 ROI: Ahorra +10 horas semanales de atención improductiva de socios.
+        </div>
+      </div>
+    </div>
+
+    <div id="geo-maps-visibility-card" style="margin-top:1.75rem; background:linear-gradient(135deg, rgba(30,41,59,0.82), rgba(15,23,42,0.9)); border:1px solid rgba(56,189,248,0.35); border-radius:18px; padding:1.75rem; backdrop-filter:blur(12px); box-shadow:0 10px 30px rgba(0,0,0,0.25);">
+      <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; margin-bottom:1rem;">
+        <div>
+          <span style="display:inline-block; background:rgba(56,189,248,0.14); color:#38bdf8; border:1px solid rgba(56,189,248,0.35); padding:4px 12px; border-radius:9999px; font-size:12px; font-weight:700; margin-bottom:8px;">📍 NUEVO SERVICIO GEO + MAPAS EN CHILE</span>
+          <h3 style="font-size:1.35rem; font-weight:800; color:#f8fafc; margin:0;">Visibilidad Total en Google Maps, Waze e IAs (ChatGPT y Gemini)</h3>
+        </div>
+        <a href="/agendar" target="_blank" style="background:linear-gradient(135deg, #2563eb, #0284c7); color:#ffffff; padding:10px 18px; border-radius:10px; text-decoration:none; font-weight:700; font-size:0.9rem; white-space:nowrap; box-shadow:0 4px 12px rgba(37,99,235,0.3);">
+          📅 Cotizar Visibilidad Local
+        </a>
+      </div>
+      <p style="color:#cbd5e1; font-size:0.97rem; line-height:1.6; margin-bottom:1.1rem;">
+        Hoy tus clientes no solo buscan en Google: le preguntan a ChatGPT, Gemini o usan Waze para llegar. Profesionalizamos tu presencia cumpliendo el 100% de las normas oficiales:
+      </p>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:1rem;">
+        <div style="background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.25); border-radius:12px; padding:1rem;">
+          <div style="color:#34d399; font-weight:700; font-size:0.95rem; margin-bottom:0.45rem;">⚡ Automatizado 24/7</div>
+          <ul style="color:#cbd5e1; font-size:0.88rem; line-height:1.55; padding-left:18px; margin:0;">
+            <li>Envío automático del link de reseña por WhatsApp tras cada cita.</li>
+            <li>Respuesta inteligente con IA a reseñas positivas vía API oficial de Google.</li>
+            <li>Reporte mensual de vistas, llamadas y clics a "Cómo llegar".</li>
+          </ul>
+        </div>
+        <div style="background:rgba(59,130,246,0.08); border:1px solid rgba(59,130,246,0.25); border-radius:12px; padding:1rem;">
+          <div style="color:#60a5fa; font-weight:700; font-size:0.95rem; margin-bottom:0.45rem;">🛡️ Setup y Control Semi-Automático</div>
+          <ul style="color:#cbd5e1; font-size:0.88rem; line-height:1.55; padding-left:18px; margin:0;">
+            <li>Optimización de ficha en <strong>Google Maps, Waze, Apple Maps y Bing/ChatGPT</strong>.</li>
+            <li>Diseño de <strong>Código QR con el logo de tu negocio</strong> para mostrador.</li>
+            <li>Borradores IA diplomáticos para reseñas críticas (aprobación humana en 1 clic).</li>
+          </ul>
         </div>
       </div>
     </div>

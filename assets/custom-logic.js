@@ -869,20 +869,9 @@ function injectCorfoSection() {
   
   missionSection.innerHTML = `
       <h2 style="font-size: 2rem; margin-bottom: 1rem; background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Impulsando a la Mujer Emprendedora</h2>
-      <p style="color: #cbd5e1; font-size: 1.1rem; line-height: 1.7; margin-bottom: 1.5rem;">
+      <p style="color: #cbd5e1; font-size: 1.1rem; line-height: 1.7;">
           IA Local Chile nace con la misión de democratizar la tecnología profunda (Deep Tech) para las Pymes de nuestro país. Como startup tecnológica fundada y liderada por mujeres, entendemos los desafíos reales de escalar un negocio tradicional. Nuestra tecnología autónoma permite a las emprendedoras y dueñas de negocios competir al nivel de Silicon Valley desde cualquier región de Chile, posicionando la innovación femenina a la vanguardia.
       </p>
-      <div style="border-top: 1px solid rgba(148,163,184,0.2); padding-top: 1.25rem;">
-        <p style="color:#94a3b8; font-size:0.9rem; margin-bottom:0.9rem;">Una empresa apoyada por <strong style="color:#60a5fa;">CHRYSALIS</strong> • Proyecto ganador <strong style="color:#34d399;">CORFO Semilla Inicia Mujer 2026</strong></p>
-        <div style="display:flex; align-items:center; justify-content:center; gap:18px; flex-wrap:wrap;">
-          <a href="https://www.corfo.gob.cl" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; background:rgba(255,255,255,0.96); padding:9px 18px; border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,0.2);">
-            <img src="./assets/logos/logo_corfo.png" alt="Logo CORFO" style="height:36px; width:auto; display:block;" />
-          </a>
-          <a href="https://chrysalis.cl" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; background:rgba(255,255,255,0.96); padding:9px 18px; border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,0.2);">
-            <img src="./assets/logos/logo_chrysalis.png" alt="Logo CHRYSALIS PUCV" style="height:36px; width:auto; display:block;" />
-          </a>
-        </div>
-      </div>
   `;
 
   // Intentar insertarlo justo antes del footer

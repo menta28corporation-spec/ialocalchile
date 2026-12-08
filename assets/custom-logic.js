@@ -60,6 +60,17 @@ const applyDOMChanges = () => {
 
          // Inyectar el badge centrado en la barra superior
          const navBar = document.querySelector('nav') || logoEl.parentElement;
+         if(navBar && !document.getElementById('main-top-nav')) {
+            const topNav = document.createElement('div');
+            topNav.id = 'main-top-nav';
+            topNav.innerHTML = `
+              <a href="#soluciones">Soluciones</a>
+              <a href="#industry-roi-section">Industrias</a>
+              <a href="#planes">Planes</a>
+              <a href="#faq">FAQ</a>
+            `;
+            navBar.appendChild(topNav);
+         }
          if(navBar && !document.getElementById('security-badge-header')) {
             navBar.style.position = 'relative';
             const badge = document.createElement('div');
@@ -125,6 +136,33 @@ const applyDOMChanges = () => {
     }
   }
 
+  // 1.11b. Botones CTA Protagonistas en el Hero (Above the fold)
+  if (!document.getElementById('hero-cta-group')) {
+    const h1 = document.querySelector('h1');
+    const heroSub = h1 ? h1.nextElementSibling : null;
+    if (heroSub && heroSub.parentNode) {
+      const ctaGroup = document.createElement('div');
+      ctaGroup.id = 'hero-cta-group';
+      ctaGroup.innerHTML = `
+        <a href="/agendar" target="_blank" class="hero-cta-primary" onclick="fetch('https://api.ialocalchile.cl/api/agendar-intent', {method:'POST', mode:'no-cors'})">
+          📅 Agendar Demo de 15 Min (Google Meet)
+        </a>
+        <a href="https://wa.me/56922138001?text=Hola,%20quiero%20conocer%20m%C3%A1s%20sobre%20IA%20Local%20Chile" target="_blank" rel="noopener noreferrer" class="hero-cta-secondary">
+          💬 Hablar por WhatsApp ahora
+        </a>
+      `;
+      heroSub.insertAdjacentElement('afterend', ctaGroup);
+    }
+  }
+
+  // Asignar ancla #soluciones a la sección de Laboratorio / Soluciones
+  if (!document.getElementById('soluciones')) {
+    const solTitle = Array.from(document.querySelectorAll('h2')).find(h => h.textContent.includes('Laboratorio de Soluciones') || h.textContent.includes('¿Cómo transformamos'));
+    if (solTitle && solTitle.closest('section')) {
+      solTitle.closest('section').id = 'soluciones';
+    }
+  }
+
   // 1.12. Texto de Footer Personalizado, Transparencia Legal y Reconocimiento CORFO/CHRYSALIS
   if (!document.getElementById('custom-melissa-footer')) {
     const allTextElements = Array.from(document.querySelectorAll('*'));
@@ -147,7 +185,7 @@ const applyDOMChanges = () => {
               </a>
             </div>
           </div>
-          © 2026 IA Local Chile • Santiago, Chile<br>
+          © 2026 IA Local Chile • Chillán y Todo Chile<br>
           <div style="margin: 10px 0; font-size: 13px;">
             <a href="/privacidad" style="color: #60a5fa; text-decoration: underline; margin-right: 12px; font-weight: 500;">Política de Privacidad</a>
             <span style="color: #4b5563;">•</span>

@@ -150,11 +150,15 @@ const applyDOMChanges = () => {
         <a href="https://wa.me/56922138001?text=Hola,%20quiero%20conocer%20m%C3%A1s%20sobre%20IA%20Local%20Chile" target="_blank" rel="noopener noreferrer" class="hero-cta-secondary">
           💬 Hablar por WhatsApp ahora
         </a>
-        <button type="button" id="hero-qr-btn" class="hero-cta-qr" onclick="window.openWaQrModal()">
+        <button type="button" id="hero-qr-btn" class="hero-cta-qr">
           📱 Ver QR WhatsApp
         </button>
       `;
       heroSub.insertAdjacentElement('afterend', ctaGroup);
+      const heroQrBtn = document.getElementById('hero-qr-btn');
+      if (heroQrBtn) {
+        heroQrBtn.addEventListener('click', () => window.openWaQrModal());
+      }
     }
   }
 
@@ -527,9 +531,9 @@ window.openWaQrModal = function() {
     modal = document.createElement('div');
     modal.id = 'wa-qr-modal';
     modal.innerHTML = `
-      <div class="wa-qr-backdrop" onclick="window.closeWaQrModal()"></div>
+      <div class="wa-qr-backdrop"></div>
       <div class="wa-qr-dialog" role="dialog" aria-modal="true" aria-labelledby="wa-qr-title">
-        <button type="button" class="wa-qr-close" onclick="window.closeWaQrModal()" aria-label="Cerrar">✕</button>
+        <button type="button" class="wa-qr-close" aria-label="Cerrar">✕</button>
         <div style="font-size:12px; font-weight:700; color:#4ade80; letter-spacing:0.5px; margin-bottom:6px;">WHATSAPP DIRECTO</div>
         <h3 id="wa-qr-title" style="margin:0 0 8px 0; font-size:20px; font-weight:800; color:#f8fafc;">Escanea con tu teléfono</h3>
         <p style="margin:0 0 16px 0; font-size:13.5px; color:#cbd5e1; line-height:1.5;">Apunta la cámara de cualquier celular para abrir el chat de <strong>IA Local Chile</strong> al instante.</p>
@@ -543,6 +547,10 @@ window.openWaQrModal = function() {
       </div>
     `;
     document.body.appendChild(modal);
+    const backdrop = modal.querySelector('.wa-qr-backdrop');
+    const closeBtn = modal.querySelector('.wa-qr-close');
+    if (backdrop) backdrop.addEventListener('click', () => window.closeWaQrModal());
+    if (closeBtn) closeBtn.addEventListener('click', () => window.closeWaQrModal());
   }
   modal.style.display = 'flex';
 };

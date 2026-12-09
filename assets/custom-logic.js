@@ -150,6 +150,9 @@ const applyDOMChanges = () => {
         <a href="https://wa.me/56922138001?text=Hola,%20quiero%20conocer%20m%C3%A1s%20sobre%20IA%20Local%20Chile" target="_blank" rel="noopener noreferrer" class="hero-cta-secondary">
           💬 Hablar por WhatsApp ahora
         </a>
+        <button type="button" id="hero-qr-btn" class="hero-cta-qr" onclick="window.openWaQrModal()">
+          📱 Ver QR WhatsApp
+        </button>
       `;
       heroSub.insertAdjacentElement('afterend', ctaGroup);
     }
@@ -516,6 +519,55 @@ function renderHistory() {
   });
   chatMessages.scrollTop = chatMessages.scrollHeight;
 }
+
+// Modal QR de WhatsApp (para escanear rápido desde PC u otro teléfono)
+window.openWaQrModal = function() {
+  let modal = document.getElementById('wa-qr-modal');
+  if (!modal) {
+    modal = document.createElement('div');
+    modal.id = 'wa-qr-modal';
+    modal.innerHTML = `
+      <div class="wa-qr-backdrop" onclick="window.closeWaQrModal()"></div>
+      <div class="wa-qr-dialog" role="dialog" aria-modal="true" aria-labelledby="wa-qr-title">
+        <button type="button" class="wa-qr-close" onclick="window.closeWaQrModal()" aria-label="Cerrar">✕</button>
+        <div style="font-size:12px; font-weight:700; color:#4ade80; letter-spacing:0.5px; margin-bottom:6px;">WHATSAPP DIRECTO</div>
+        <h3 id="wa-qr-title" style="margin:0 0 8px 0; font-size:20px; font-weight:800; color:#f8fafc;">Escanea con tu teléfono</h3>
+        <p style="margin:0 0 16px 0; font-size:13.5px; color:#cbd5e1; line-height:1.5;">Apunta la cámara de cualquier celular para abrir el chat de <strong>IA Local Chile</strong> al instante.</p>
+        <div style="background:#ffffff; padding:14px; border-radius:16px; display:inline-block; box-shadow:0 8px 24px rgba(0,0,0,0.35); margin-bottom:14px;">
+          <img src="./assets/qr_whatsapp.png" alt="Código QR WhatsApp IA Local Chile" style="width:210px; height:210px; display:block;" />
+        </div>
+        <div style="font-size:14px; font-weight:700; color:#e2e8f0; margin-bottom:14px;">📞 +56 9 2213 8001</div>
+        <a href="https://wa.me/56922138001?text=Hola,%20quiero%20conocer%20m%C3%A1s%20sobre%20IA%20Local%20Chile" target="_blank" rel="noopener noreferrer" class="hero-cta-secondary" style="width:100%; justify-content:center;">
+          💬 Abrir WhatsApp en este dispositivo
+        </a>
+      </div>
+    `;
+    document.body.appendChild(modal);
+  }
+  modal.style.display = 'flex';
+};
+
+window.closeWaQrModal = function() {
+  const modal = document.getElementById('wa-qr-modal');
+  if (modal) modal.style.display = 'none';
+};
+
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') window.closeWaQrModal();
+});
+
+// Botón flotante compacto "QR" junto al botón de WhatsApp
+function injectWaQrFloatPill() {
+  if (document.getElementById('wa-float-qr-pill')) return;
+  const pill = document.createElement('button');
+  pill.id = 'wa-float-qr-pill';
+  pill.type = 'button';
+  pill.title = 'Mostrar Código QR de WhatsApp';
+  pill.innerHTML = '📱 QR';
+  pill.onclick = function() { window.openWaQrModal(); };
+  document.body.appendChild(pill);
+}
+injectWaQrFloatPill();
 
 // Delegación global única para clics en chips de sugerencia (evita duplicidad)
 document.addEventListener('click', function(e) {

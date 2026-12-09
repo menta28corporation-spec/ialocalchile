@@ -337,6 +337,100 @@ html {
   background: rgba(37, 211, 102, 0.22);
 }
 
+.hero-cta-qr {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: rgba(15, 23, 42, 0.78);
+  color: #e2e8f0;
+  border: 1px solid rgba(148, 163, 184, 0.38);
+  padding: 14px 18px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 14.5px;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.hero-cta-qr:hover {
+  transform: translateY(-2px);
+  border-color: #4ade80;
+  background: rgba(30, 41, 59, 0.92);
+}
+
+#wa-float-qr-pill {
+  position: fixed;
+  bottom: 38px;
+  right: 95px;
+  z-index: 999997;
+  background: rgba(15, 23, 42, 0.92);
+  color: #f8fafc;
+  border: 1px solid rgba(74, 222, 128, 0.55);
+  padding: 7px 12px;
+  border-radius: 9999px;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(8px);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+#wa-float-qr-pill:hover {
+  transform: scale(1.05);
+  background: rgba(22, 163, 74, 0.9);
+}
+
+#wa-qr-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.wa-qr-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.78);
+  backdrop-filter: blur(6px);
+}
+
+.wa-qr-dialog {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 340px;
+  background: linear-gradient(145deg, #0f172a, #1e293b);
+  border: 1px solid rgba(74, 222, 128, 0.35);
+  border-radius: 20px;
+  padding: 24px 20px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.wa-qr-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #cbd5e1;
+  border: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.wa-qr-close:hover {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
 /* -------------------------------------------------------------
    MODO CELULAR Y RESPONSIVE (< 768px y 375px)
    ------------------------------------------------------------- */
@@ -381,11 +475,19 @@ html {
   }
 
   .hero-cta-primary,
-  .hero-cta-secondary {
+  .hero-cta-secondary,
+  .hero-cta-qr {
     width: 100%;
     max-width: 340px;
     font-size: 14px;
     padding: 13px 16px;
+  }
+
+  #wa-float-qr-pill {
+    bottom: 24px;
+    right: 74px;
+    padding: 6px 10px;
+    font-size: 11.5px;
   }
 
   #geo-maps-visibility-card {

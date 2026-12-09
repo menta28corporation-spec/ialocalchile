@@ -564,6 +564,18 @@ document.addEventListener('keydown', function(e) {
   if (e.key === 'Escape') window.closeWaQrModal();
 });
 
+// Delegación global para abrir/cerrar Modal QR WhatsApp (inmune a re-renderizados de React y CSP)
+document.addEventListener('click', function(e) {
+  if (e.target.closest('#hero-qr-btn') || e.target.closest('#wa-float-qr-pill')) {
+    e.preventDefault();
+    window.openWaQrModal();
+    return;
+  }
+  if (e.target.closest('.wa-qr-close') || e.target.closest('.wa-qr-backdrop')) {
+    window.closeWaQrModal();
+  }
+});
+
 // Botón flotante compacto "QR" junto al botón de WhatsApp
 function injectWaQrFloatPill() {
   if (document.getElementById('wa-float-qr-pill')) return;
@@ -572,7 +584,6 @@ function injectWaQrFloatPill() {
   pill.type = 'button';
   pill.title = 'Mostrar Código QR de WhatsApp';
   pill.innerHTML = '📱 QR';
-  pill.onclick = function() { window.openWaQrModal(); };
   document.body.appendChild(pill);
 }
 injectWaQrFloatPill();

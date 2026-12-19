@@ -12,7 +12,8 @@
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#1a1a1a" />
-    <title>IA Local Chile | Agencia de Automatización B2B</title>
+    <title>IA Local Chile | Automatización e Inteligencia Artificial Local para Pymes</title>
+    <link rel="canonical" href="https://ialocalchile.cl/" />
     
     <!-- Meta Tags Básicos -->
     <meta name="description" content="Automatizamos la atención al cliente y ventas de tu Pyme en Chile usando Inteligencia Artificial 24/7. Reduce costos y agenda más reuniones." />
@@ -32,18 +33,9 @@
     <meta name="twitter:description" content="Automatiza tus ventas y redes sociales con nuestro Motor de IA Local. ¡Descubre nuestros planes para Pymes!" />
     <meta name="twitter:image" content="https://ialocalchile.cl/og-image.png" />
     
-    <!-- Fonts (Auto-hospedadas - Cumplimiento Ley 19.628 / GDPR - Cero llamadas a Google) -->
+    <!-- Fonts (Auto-hospedadas - Cumplimiento Ley 19.628 / 21.719 - Cero llamadas a Google) -->
     <link rel="stylesheet" href="./assets/fonts.css">
-    <script>
-      // Polyfill tsParticles engine checkVersion
-      if (typeof Object.prototype.checkVersion === 'undefined') {
-        Object.defineProperty(Object.prototype, 'checkVersion', {
-          value: function() { return true; },
-          writable: true,
-          configurable: true
-        });
-      }
-    </script>
+    <script src="./assets/polyfills.js"></script>
     <script type="module" crossorigin src="./assets/index-C9jcPgtJ.js?v=5"></script>
     <link rel="modulepreload" crossorigin href="./assets/Constants-ANgLf70X.js">
     <link rel="modulepreload" crossorigin href="./assets/MathUtils-zWQCnx96.js">
@@ -52,28 +44,45 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
+      "@type": "ProfessionalService",
       "name": "IA Local Chile",
-      "url": "https://ialocalchile.cl",
+      "legalName": "Inteligencia Artificial Local Chile SpA",
+      "url": "https://ialocalchile.cl/",
       "logo": "https://ialocalchile.cl/favicon-512x512.png",
-      "description": "Agencia de Automatización B2B e Inteligencia Artificial para Pymes en Chile. Reducción de costos y aumento de ventas con bots inteligentes.",
+      "image": "https://ialocalchile.cl/og-image.png",
+      "description": "Inteligencia Artificial Local y automatización B2B 24/7 para Pymes en Chile (clínicas, inmobiliarias, estudios jurídicos y comercio). Procesamiento soberano bajo Ley N° 19.628 y Ley N° 21.719.",
+      "email": "ventas@ialocalchile.cl",
+      "telephone": "+56922138001",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Chile"
+      },
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Santiago",
+        "addressLocality": "Chillán",
+        "addressRegion": "Ñuble",
         "addressCountry": "CL"
       },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "customer service",
-        "availableLanguage": "Spanish"
+      "founder": {
+        "@type": "Person",
+        "name": "Melissa Gissele Núñez Lagos"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Planes de Automatización e IA Local",
+        "itemListElement": [
+          {"@type": "Offer", "name": "Plan Presencia Digital", "price": "74500", "priceCurrency": "CLP"},
+          {"@type": "Offer", "name": "Plan Piloto Automático", "price": "144500", "priceCurrency": "CLP"},
+          {"@type": "Offer", "name": "Plan Dominio Total", "price": "224500", "priceCurrency": "CLP"}
+        ]
       }
     }
     </script>
-    <link rel="stylesheet" href="./assets/custom-styles.css?v=122">
+    <link rel="stylesheet" href="./assets/custom-styles.css?v=123">
   </head>
   <body>
-    <div id="promo-banner" class="animated-entrance" style="background: linear-gradient(90deg, #FF0055, #9900FF); color: white; text-align: center; padding: 12px; font-family: 'Inter', sans-serif; font-weight: 700; font-size: 16px; z-index: 999999; position: fixed; top: 0; left: 0; width: 100%; box-shadow: 0 4px 15px rgba(255,0,85,0.3); opacity: 0; animation-delay: 0.2s;">
-      50% DE DESCUENTO para los primeros 3 Founders o referidos
+    <div id="promo-banner" class="animated-entrance" style="background: linear-gradient(90deg, #0f172a, #1d4ed8, #0f766e); color: #f8fafc; text-align: center; padding: 10px 14px; font-family: 'Inter', sans-serif; font-weight: 600; font-size: 14px; border-bottom: 1px solid rgba(96,165,250,0.35); z-index: 999999; position: fixed; top: 0; left: 0; width: 100%; box-shadow: 0 4px 16px rgba(15,23,42,0.45); opacity: 0; animation-delay: 0.2s;">
+      🚀 Cupos de lanzamiento: 50% OFF primeros clientes Pyme • Proyecto Ganador CORFO / CHRYSALIS
     </div>
     
     <div id="root" style="padding-top: 48px;"></div>
@@ -106,7 +115,7 @@
             </button>
           </div>
           <div style="font-size: 10px; color: #777; text-align: center; margin-top: 4px; line-height: 1.2;">
-            Al enviar un mensaje aceptas nuestra <a href="/privacidad" target="_blank" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Política de Privacidad</a> y el tratamiento de tus datos conforme a la Ley N° 19.628 de Chile.
+            Al enviar un mensaje aceptas nuestra <a href="/privacidad" target="_blank" style="color: #2563eb; text-decoration: underline; font-weight: 500;">Política de Privacidad</a> y el tratamiento conforme a la Ley N° 19.628 y Ley N° 21.719 de Chile.
           </div>
         </div>
         
@@ -127,6 +136,6 @@
     </div>
 
     <!-- LÓGICA EXTERNA (PRECIOS, CHATBOT Y MUTACIONES) -->
-    <script defer src="./assets/custom-logic.js?v=134"></script>
+    <script defer src="./assets/custom-logic.js?v=135"></script>
   </body>
 </html>

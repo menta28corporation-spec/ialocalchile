@@ -808,8 +808,10 @@ footer {
   display: none;
   width: 365px;
   max-width: calc(100vw - 28px);
-  height: 500px;
-  max-height: calc(100vh - 130px);
+  height: min(500px, calc(100vh - 250px));
+  height: min(500px, calc(100dvh - 250px));
+  max-height: calc(100vh - 250px);
+  max-height: calc(100dvh - 250px);
   background: #ffffff;
   border-radius: 16px;
   box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
@@ -855,7 +857,8 @@ footer {
 }
 
 #chat-messages {
-  flex-grow: 1;
+  flex: 1 1 auto;
+  min-height: 0;
   padding: 14px;
   overflow-y: auto;
   background: #f8fafc;
@@ -1223,7 +1226,10 @@ footer {
 
   #wa-chat {
     width: calc(100vw - 28px);
-    height: min(460px, calc(100vh - 150px));
+    height: min(460px, calc(100vh - 230px));
+    height: min(460px, calc(100dvh - 230px));
+    max-height: calc(100vh - 230px);
+    max-height: calc(100dvh - 230px);
   }
 
   .wa-float-direct {

@@ -8,7 +8,7 @@ Ayudamos a clínicas independientes en Chile a responder WhatsApp y su página w
 ## Planes para Clínicas (valores referenciales en CLP + equivalente en UF, más IVA)
 - **Plan Esencial — Recepción 24/7 ($150.000 + IVA/mes, aprox. 3,6 UF/mes):** WhatsApp y chat web, precios, horarios, dirección, Fonasa/Isapre, enlace directo a la agenda de la clínica y modo horario configurable con paso a recepción humana. Instalación única $170.000 (4 UF), bonificada para las primeras 3 clínicas piloto.
 - **Plan Pro — Clínica Completa ($230.000 + IVA/mes, aprox. 5,5 UF/mes):** Todo lo de Esencial + buscador privado de documentos internos (precios, convenios y protocolos) + resumen mensual de resultados + 1 mensaje de seguimiento + enlace a reseñas en Google Maps + actualización mensual de precios y promociones. Instalación única $170.000 (4 UF), bonificada para las primeras 3 clínicas piloto.
-- **Plan Equipo Propio — Privacidad Máxima (Desde $250.000 + IVA/mes, desde 6 UF/mes):** Todo lo de Pro + computador compacto instalado dentro de la propia clínica, archivos siempre en la red interna, mantención y actualizaciones remotas y contrato reforzado Ley N° 21.719. Instalación única desde $625.000 (15 UF).
+- **Plan Privacidad Máxima — 100% Local Dedicado (Desde $250.000 + IVA/mes, desde 6 UF/mes):** Todo lo de Pro + capacidad dedicada 100% local en nuestro servidor privado en Chile (cero salida a nubes externas), monitoreo, respaldos y actualizaciones incluidas y contrato reforzado Ley N° 21.719. Instalación única desde $625.000 (15 UF).
 
 ## Modos de Atención
 1. **Solo Fuera de Horario:** En horario laboral atiende el equipo humano; noches, fines de semana y festivos responde el asistente.
